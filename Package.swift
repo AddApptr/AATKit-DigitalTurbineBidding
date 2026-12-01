@@ -20,8 +20,8 @@ let package = Package(
     ],
     dependencies: [
         // Mark: Dependencies Begin
-        .package(url: "https://github.com/AddApptr/AATKit.git", exact: "3.19.0-beta1"),
-        .package(url: "https://github.com/AddApptr/AATKit-GraviteRTB.git", exact: "3.19.0-beta1"),
+        .package(url: "https://github.com/AddApptr/AATKit.git", exact: "3.19.0"),
+        .package(url: "https://github.com/AddApptr/AATKit-GraviteRTB.git", exact: "3.19.0"),
         // Mark: Dependencies End
     ],
     // Mark: Targets
@@ -40,13 +40,13 @@ let package = Package(
         // Mark: Binary Targets
         .binaryTarget(
             name: "AATDigitalTurbineBiddingAdapter",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/AATDigitalTurbineBiddingAdapter.zip",
-            checksum: "eb4fdc07bd4083caf84b3886eda91efede8ee5028a91084faf40e278a01c3707"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/AATDigitalTurbineBiddingAdapter.zip",
+            checksum: "1cf74bd974ff869030faaa51dc0b110896f42d0ddeac8243328656e6a1c7ca71"
         ),
         .binaryTarget(
             name: "AATIASDKCore",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/IASDKCore.zip",
-            checksum: "309f7577a8c28dc4df640b3d3967701c8eca992a53e87da07c95a99726dfd795"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/IASDKCore.zip",
+            checksum: "ba89f9da5d47df9e74bce415e2252b67a33efdcd0160cb247a04b8ad4f8a98c4"
         ),
     ]
 )
